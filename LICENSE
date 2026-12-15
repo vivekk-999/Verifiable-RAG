@@ -1,0 +1,90 @@
+COMMERCIAL SOFTWARE LICENSE AGREEMENT
+(Commercial Source-Code License)
+
+Copyright (c) 2026 Vivek Chowdary Dama / Personal AI Assistant. All rights reserved.
+
+IMPORTANT — PLEASE READ CAREFULLY:
+This Commercial Software License Agreement ("Agreement") is a legal agreement between you ("Licensee", "Buyer", or "Customer") and Vivek Chowdary Dama ("Licensor", "Author", or "Copyright Holder") governing the purchase, download, access, and use of the Personal AI Assistant software, original source code, architecture, and associated documentation (collectively, the "Software").
+
+By purchasing, downloading, accessing, copying, or otherwise using the Software, you agree to be bound by the terms and conditions of this Agreement. If you do not agree to these terms, do not purchase, download, or use the Software.
+
+================================================================================
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+================================================================================
+(a) Licensor Retention of Rights: The Licensor retains all sole and exclusive ownership, copyright, title, and intellectual property rights in and to the original source code, algorithms, architecture, user interface designs, and documentation of the Software.
+(b) License Only: The Software is licensed, NOT sold. Purchase of the Software conveys only the limited, non-exclusive rights explicitly granted in Section 2, and does NOT transfer copyright, ownership, or title in the original Software to the Licensee.
+(c) No Claim of Ownership: The Licensee shall not claim copyright, patent, trademark, or proprietary authorship over the Licensor's original source code, architecture, or designs.
+
+================================================================================
+2. PERMITTED USES — WHAT THE BUYER CAN DO
+================================================================================
+Subject to the valid purchase or acquisition of a license (or an authorized sales channel) and continuous compliance with this Agreement, the Licensor grants the Licensee a perpetual, non-exclusive, non-transferable, revocable license to:
+
+1. Personal & Commercial Use: Use the purchased source code for personal, internal business, or commercial purposes.
+2. Modify & Refactor: Modify, customize, rewrite, extend, or refactor the source code to fit their specific requirements.
+3. Rebrand & Redesign: Change the logo, banner, branding, colors, user interface, layout, text, themes, and visual design.
+4. Add or Remove Features: Add new features, integrations, workflows, and tools, or remove existing functionality.
+5. Swap AI Models & Providers: Change, replace, or integrate different AI models, LLM providers, embedding models, vector stores, databases, and APIs.
+6. Create Customized Versions: Create their own customized, branded version of the application.
+7. Deploy on Any Infrastructure: Deploy and self-host the customized application on their own website, domain, VPS, cloud provider (e.g., AWS, GCP, Azure, Vercel, Render), or internal enterprise infrastructure.
+8. Business Operations: Use the customized application to power internal business workflows, customer service, internal tooling, or client operations.
+9. Monetization of Applications: Make money from services, client projects, or Software-as-a-Service (SaaS) applications built using the customized application (e.g., charging end-users for access to a hosted, running application service).
+
+================================================================================
+3. PROHIBITED USES — WHAT THE BUYER CANNOT DO
+================================================================================
+The Licensee is strictly prohibited from:
+
+1. Reselling Source Code: Reselling the original purchased source code, in whole or in part.
+2. Redistribution & Sharing: Redistributing, sharing, gifting, lending, leasing, or transferring the original or uncompiled source code to any other person or third party.
+3. Public Repositories: Uploading, publishing, or making the source code publicly accessible on GitHub, GitLab, Bitbucket, forums, torrents, or any public code repository or website.
+4. Publishing Source Code: Publishing the source code (for free or for payment) on any website, marketplace, or download link.
+5. Selling Source-Code Products & Templates: Selling, licensing, or distributing the source code as a source-code product, starter kit, template, boilerplate, UI kit, or digital asset to other customers.
+6. Third-Party Code Access: Giving end-users, clients, or third parties direct access to the underlying source code itself.
+7. Competing Source-Code Products: Creating a competing source-code product, template, or digital boilerplate that is substantially similar to or derived from the purchased source code, and selling or redistributing that source code.
+8. False Ownership Claims: Claiming ownership, copyright, or authorship of the Licensor's original source code.
+9. Altering Copyright Notices: Removing, obscuring, or altering copyright notices or licensing terms in a manner that falsely misrepresents the original authorship.
+
+================================================================================
+4. CLARIFYING DISTINCTION (APPLICATION VS. SOURCE CODE)
+================================================================================
+- PERMITTED APPLICATION MONETIZATION:
+  The Licensee IS allowed to commercially deploy, monetize, and charge end-users for access to a hosted, running application service built and customized from the Software.
+  Example: A buyer purchases the software -> modifies the branding, UI, features, AI model, and database -> deploys the customized assistant to their own website/domain -> charges their own clients or subscribers for access to the running AI service.
+
+- PROHIBITED SOURCE CODE DISTRIBUTION:
+  The Licensee IS NOT allowed to commercially resell, distribute, or publish the SOURCE CODE itself, or a substantially similar source-code derivative.
+  Example: A buyer purchases the software -> makes little or no meaningful modification -> renames the project -> uploads the source code to another marketplace or repository -> sells or distributes the source code to other developers or buyers.
+
+================================================================================
+5. THIRD-PARTY LIBRARIES, MODELS, & SERVICES
+================================================================================
+(a) Open-Source Dependencies: The Software utilizes open-source third-party libraries, frameworks, and tools (including FastAPI, React, Vite, LangChain, Motor, PyMongo, Lucide, and others). All third-party software remains the property of their respective copyright holders and is subject to their respective open-source licenses (e.g., MIT, Apache 2.0, BSD). Nothing in this Agreement restricts your rights under applicable open-source third-party licenses or claims ownership over third-party software.
+(b) Buyer Responsibility for Third-Party Services & Costs: The Software connects to external APIs and services, including Groq Cloud API, MongoDB / MongoDB Atlas, and hosting providers. The Licensee is solely responsible for:
+    (i) Procuring and maintaining their own valid API keys, credentials, and accounts for external services.
+    (ii) Paying all costs, usage fees, compute fees, subscription charges, and bandwidth expenses incurred through third-party services.
+    (iii) Complying with the terms of service and acceptable use policies of all third-party providers.
+
+================================================================================
+6. DISCLAIMER OF WARRANTY ("AS IS")
+================================================================================
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AND NON-INFRINGEMENT.
+
+THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS, BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE, OR THAT ANY DEFECTS WILL BE CORRECTED. THE LICENSEE ASSUMES ALL RISK AND RESPONSIBILITY FOR THE SELECTION, INSTALLATION, OPERATION, AND RESULTS OBTAINED FROM THE SOFTWARE.
+
+================================================================================
+7. LIMITATION OF LIABILITY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR, AUTHOR, OR COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, REVENUE, PROFITS, OR GOODWILL; BUSINESS INTERRUPTION; OR COMPUTER FAILURE), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF, OR INABILITY TO USE, THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+IN ALL CIRCUMSTANCES, THE TOTAL MAXIMUM LIABILITY OF THE LICENSOR ARISING UNDER OR IN CONNECTION WITH THIS AGREEMENT SHALL NOT EXCEED THE TOTAL PURCHASE PRICE ACTUALLY PAID BY THE LICENSEE FOR THE SOFTWARE.
+
+================================================================================
+8. TERMINATION
+================================================================================
+This license is effective until terminated. The license rights granted herein will terminate immediately and automatically without notice if the Licensee breaches any provision of this Agreement. Upon termination, the Licensee must immediately destroy and delete all copies of the source code in its possession or control.
+
+================================================================================
+9. ENTIRE AGREEMENT
+================================================================================
+This Agreement constitutes the complete and exclusive understanding between the parties regarding the subject matter hereof and supersedes all prior agreements, representations, or understandings.

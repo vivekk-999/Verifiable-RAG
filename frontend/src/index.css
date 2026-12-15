@@ -1,0 +1,45 @@
+@import './companion.css';
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-primary, #090d14);
+  color: var(--text-primary, #f8fafc);
+}
+
+.error-boundary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  text-align: center;
+  background-color: var(--bg-primary, #090d14);
+  color: var(--text-primary, #f8fafc);
+  padding: 24px;
+  font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+.error-boundary h2 {
+  margin-bottom: 1rem;
+  font-family: var(--font-heading, sans-serif);
+  font-weight: 700;
+}
+
+.error-boundary button {
+  margin-top: 1.5rem;
+  padding: 10px 24px;
+  background-color: var(--accent-primary, #6366f1);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md, 12px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.error-boundary button:hover {
+  background-color: var(--accent-hover, #4f46e5);
+}
